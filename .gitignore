@@ -1,0 +1,28 @@
+# Node
+web/node_modules/
+web/.next/
+web/out/
+web/.vercel/
+web/*.tsbuildinfo
+web/next-env.d.ts
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
+.playwright-mcp/
+
+# 배포 불필요 파일
+claude.md
+step3-deploy-guide.md
+vercel.md
+web_upgrade.md
+webplan.md
+plan.md
+capture.png
